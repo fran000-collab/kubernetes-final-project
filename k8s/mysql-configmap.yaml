@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: mysql-config
+  namespace: final-project
+data:
+  MYSQL_DATABASE: finalproject
+  MYSQL_USER: projectuser
+  MYSQL_PASSWORD: projectpass123
